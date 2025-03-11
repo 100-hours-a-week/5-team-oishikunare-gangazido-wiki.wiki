@@ -32,8 +32,10 @@
 ---
 
 ## 🌏 팀 협업 규칙
-- [QA 템플릿]()
-- [PR 템플릿]()
+- [QA 템플릿](https://github.com/100-hours-a-week/5-team-oishikunare-gangazido-wiki/wiki/QA-%ED%85%9C%ED%94%8C%EB%A6%BF)
+- [QA 리포트 예시](https://github.com/100-hours-a-week/5-team-oishikunare-gangazido-wiki/wiki/QA-%EB%A6%AC%ED%8F%AC%ED%8A%B8-%EC%98%88%EC%8B%9C)
+- [PR 템플릿](https://github.com/100-hours-a-week/5-team-oishikunare-gangazido-wiki/wiki/PR-%ED%85%9C%ED%94%8C%EB%A6%BF)
+- [PR 예시](https://github.com/100-hours-a-week/5-team-oishikunare-gangazido-wiki/wiki/PR-%EC%98%88%EC%8B%9C)
 
 ## 📆 일정  
 - [개발 주요 일정 - 스프린트 플래닝](https://www.notion.so/adapterz/1a6394a4806180ee9abcfb92c1bad6c1?pvs=4)    
