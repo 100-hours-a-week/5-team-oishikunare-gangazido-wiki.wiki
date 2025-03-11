@@ -9,9 +9,9 @@
 ---
 
 ## 🌏 소개  
-- [서비스 소개]()  
-- [만든 사람들]()  
-- [주요 기능]()  
+- [서비스 소개](https://github.com/100-hours-a-week/5-team-oishikunare-gangazido-wiki/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%86%8C%EA%B0%9C)  
+- [만든 사람들](https://github.com/100-hours-a-week/5-team-oishikunare-gangazido-wiki/wiki/%EB%A7%8C%EB%93%A0-%EC%82%AC%EB%9E%8C%EB%93%A4)  
+- [주요 기능](https://github.com/100-hours-a-week/5-team-oishikunare-gangazido-wiki/wiki/%EC%A3%BC%EC%9A%94-%EA%B8%B0%EB%8A%A5)  
 
 ---
 
@@ -20,52 +20,50 @@
 - [ERD 설계](https://www.erdcloud.com/d/rRndLsTZoZfF7MeHS)
 - [피그마 화면 설계](https://www.figma.com/design/YdhTmMhMkfgceSMgbcJ7mi/5%ED%8C%80-%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84?node-id=7223-21707&t=eLhetWINOI3Pk1JS-1)
 - [피그잼 서비스 기획](https://www.figma.com/board/WtUCBdbJi9dI3Wv6wT7FHO/5%ED%8C%80-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B8%B0%ED%9A%8D?node-id=0-1&t=p0wfzXRlIa6MQOh4-1) 
-- [컴포넌트 정보]()  
-- [컨벤션 룰]()  
+- [컴포넌트 정보](https://github.com/100-hours-a-week/5-team-oishikunare-gangazido-wiki/wiki/%EC%BB%A8%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%A0%95%EB%B3%B4)  
+- [컨벤션 룰](https://github.com/100-hours-a-week/5-team-oishikunare-gangazido-wiki/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98-%EB%A3%B0)  
 
 ---
 
 ## 🌏 아키텍처  
-- [아키텍처 이미지]()  
-- [기술적 의사결정]()  
+- [아키텍처 이미지](https://github.com/100-hours-a-week/5-team-oishikunare-gangazido-wiki/wiki/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%9D%B4%EB%AF%B8%EC%A7%80)  
+- [기술적 의사결정](https://github.com/100-hours-a-week/5-team-oishikunare-gangazido-wiki/wiki/%EA%B8%B0%EC%88%A0%EC%A0%81-%EC%9D%98%EC%82%AC%EA%B2%B0%EC%A0%95)  
 
 ---
 
 ## 📆 일정  
-- [개발 주요 일정 - 스프린트 플래닝](https://www.notion.so/adapterz/1a6394a4806180ee9abcfb92c1bad6c1?pvs=4)  
-- [개발 타임라인]()  
+- [개발 주요 일정 - 스프린트 플래닝](https://www.notion.so/adapterz/1a6394a4806180ee9abcfb92c1bad6c1?pvs=4)    
 
 ---
 
 ## 🛠️ 트러블슈팅  
-- [최근 검색 기록]()  
-- [이미지 리사이징]()  
-- [axios 인스턴스 문제]()  
-- [실시간 채팅]()  
+- [트러블 슈팅 1]()  
+- [트러블 슈팅 2]()  
+- [트러블 슈팅 3]()  
+- [트러블 슈팅 4]()  
 
 ---
 
 ## 🎯 기능  
-- [이미지 편집]()  
+- [지도(메인)]()  
+- [로그인/회원가입]()  
 - [채팅]()  
-- [무한 스크롤]()  
-- [태그 검색(최근 검색 기록)]()  
-- [유효성 검사]()  
-- [반응형 디자인]()  
+- [내 정보 관리]()  
+- [반려견 정보 관리]()    
 
 ---
 
 ## 📦 모듈화  
-- [커스텀 모달]()  
-- [버튼]()  
-- [슬라이드]()  
-- [인풋]()  
-- [태그 등록]()  
-- [axios 인스턴스]()  
+- [react 개념인듯..]()  
+- [2]()  
+- [3]()  
+- [4]()  
+- [5]()  
+- [6]()  
 
 ---
 
 ## 💬 소감  
-프로젝트를 진행하면서 얻은 인사이트와 배운 점을 정리합니다.  
+프로젝트를 진행하면서 얻은 인사이트와 배운 점을 정리  
 
 ---
