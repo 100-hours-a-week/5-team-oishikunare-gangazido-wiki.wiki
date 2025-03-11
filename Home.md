@@ -31,6 +31,10 @@
 
 ---
 
+## 🌏 팀 협업 규칙
+- [QA 템플릿]()
+- [PR 템플릿]()
+
 ## 📆 일정  
 - [개발 주요 일정 - 스프린트 플래닝](https://www.notion.so/adapterz/1a6394a4806180ee9abcfb92c1bad6c1?pvs=4)    
 
