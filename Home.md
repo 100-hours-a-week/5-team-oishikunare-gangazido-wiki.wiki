@@ -20,6 +20,7 @@
 - [ERD 설계](https://www.erdcloud.com/d/rRndLsTZoZfF7MeHS)
 - [피그마 화면 설계](https://www.figma.com/design/YdhTmMhMkfgceSMgbcJ7mi/5%ED%8C%80-%ED%99%94%EB%A9%B4-%EC%84%A4%EA%B3%84?node-id=7223-21707&t=eLhetWINOI3Pk1JS-1)
 - [피그잼 서비스 기획](https://www.figma.com/board/WtUCBdbJi9dI3Wv6wT7FHO/5%ED%8C%80-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B8%B0%ED%9A%8D?node-id=0-1&t=p0wfzXRlIa6MQOh4-1) 
+- [유저 플로우](https://github.com/100-hours-a-week/5-team-oishikunare-gangazido-wiki/wiki/%EC%9C%A0%EC%A0%80-%ED%94%8C%EB%A1%9C%EC%9A%B0)
 - [컴포넌트 정보](https://github.com/100-hours-a-week/5-team-oishikunare-gangazido-wiki/wiki/%EC%BB%A8%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%A0%95%EB%B3%B4)  
 - [컨벤션 룰](https://github.com/100-hours-a-week/5-team-oishikunare-gangazido-wiki/wiki/%EC%BB%A8%EB%B2%A4%EC%85%98-%EB%A3%B0)  
 
