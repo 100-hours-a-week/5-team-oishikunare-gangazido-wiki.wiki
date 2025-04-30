@@ -1,4 +1,6 @@
 # 🐶 강아지도 WIKI
+<img src="https://github.com/user-attachments/assets/fe8d393a-34fc-44a1-a375-e2b83eb0b3eb" alt="gangazido-logo-header" width="300"/>
+
 
 ## 📆 프로젝트 기간  
 - 2025.02 - 2025.05  
