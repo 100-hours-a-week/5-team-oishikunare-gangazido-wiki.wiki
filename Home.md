@@ -6,7 +6,8 @@
 - 2025.02 - 2025.05  
 
 ## 🌐 서비스 바로가기  
-- [강아지도 서비스](배포 URL - 추후 수정)
+- [강아지도 서비스](https://www.gangazido.com/map)
+- [강아지도 dev.ver](https://dev.gangazido.com/map)
 
 ---
 
